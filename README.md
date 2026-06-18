@@ -1,0 +1,1 @@
+# Kotlin-DeFi-Dashboard\n\n## Overview\nEnterprise-grade defi dashboard implementation in Kotlin.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/Kotlin-DeFi-Dashboard.git\ncd Kotlin-DeFi-Dashboard\n# Build instructions depend on the language\n```\n
